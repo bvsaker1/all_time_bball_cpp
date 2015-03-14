@@ -1,0 +1,19 @@
+This program, Sakersoft All-Time Baseball 1.5, is the sole 
+property of Sakersoft. By accepting this license, the user 
+agrees to the following conditions of use.
+
+This product is freely distributable and comes with a 10 
+day free trial period.  After 10 days the program expires 
+unless it is registered with a valid license which can be 
+obtained at http://www.sakersoft.com.  Licenses may be shared
+on all machines personally used by the licensee but not on a 
+network that may be accessed by individuals who have not 
+purchased a license.
+
+The user accepts the product as it is and will not hold Sakersoft 
+or its officers liable for data loss, corruption or any damages 
+caused by the above said program.
+
+Furthermore, in the event that Sakersoft or its officers are sued, 
+all court proceedings must take place in the home state of 
+Sakersoft (Utah).

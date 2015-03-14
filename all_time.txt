@@ -1,0 +1,81 @@
+All-Time Baseball is a statistics based baseball game that 
+lets the teams, from any year, that you chose play each other.  
+Users can also construct their own custom teams where players
+can be chosen from any team since 1901. Teams are listed from 
+1901 to the present.
+
+Try All-Time Baseball today. A 10 day free trial is available
+to everyone.  At the end of 10 days the product will need
+a new license to continue working.  This can be purchased
+online at http://www.sakersoft.com/all-time/buyit.asp or within 
+the application.
+
+Instructions:
+
+A previously saved game can be loaded by clicking the Load 
+button and selecting the desired file.
+
+Select two teams by selecting the year and then the actual team.
+For custom teams that you have constructed, select Custom instead
+of the year.
+
+If you would like to create your own team or edit a team, you
+will need to click the 'Custom Team' button.  You will be taken
+to a Custom Team screen.  First type in the name of the team you
+want to create.  Once you have typed in the name, click on the
+'New Team' button.  Now start selecting players for your team.
+You can search by team or player name.  To search by player name,
+just type in the name of the player or a significant part of the
+players name.  Click the 'Find Player' button.  The team year and
+teams will be displayed for teams that match the player.  Once a
+player you want is selected, click the 'Add Player' button.  At 
+least 9 players must be selected, one for each position.  It is
+recommended that several reserve players are also selected.
+
+Click the Roster button for the selected team to see the team
+stats.  If a designated hitter is desired for the team, check
+the checkbox.  When ready click next.  
+
+Select a player for each position starting with the pitcher.
+Once all of the players for a team have been selected, set the
+batting order.  Repeat these same steps for the visiting team.
+
+The game is now ready to be played.  The ball diamond shows
+a red base for each base that is occupied. Click the Pitch 
+button for each hitter.  The current hitter is highlighted.
+The result of each at bat is displayed below the ball diamond.
+
+To change the current hitter, click the Manage button.  In the 
+Who To Replace combo box, select the batter or position.  If 
+the batter is selected this is the same as a pinch hitter.  All
+available players will be listed.  If the position is selected
+then all available players from that position will be listed.
+
+To change the pitcher, click the Manage button on the right side
+of the dialog.  All available pitchers will be listed. Select a
+new pitcher if desired and click OK.
+
+Team statistics of the team that is currently hitting can be viewed
+by clicking on the Team Stats button on the left of the dialog.
+Team statistics for the team in the field can be viewed by clicking
+on the Team Stats button on the right of the dialog.
+
+A game can be saved by clicking the Save button and entering
+the name to be used for the saved game.
+
+Season stats are saved if the enable season checkbox is checked.  The season stats page is displayed after the Season button is clicked when All-Time baseball first comes up.  Statistics for the players are displayed as well as team records.  Game scores are saved and the logs can be viewed by selecting the desired game.  This Season Stats feature requires a permanent license.
+
+Other Notes:
+
+Each player's batting statistics are adjusted to the pitcher's
+ERA.  If the pitcher has a high ERA then the hitting statistics
+get better.  If the pitcher has a lower ERA then the hitting 
+statistics get worse.
+
+A batter with no statistics (ie .000 batting average) will be
+adjusted to be .260. A pitcher with no ERA will be adjusted to be
+4.00. 
+
+The program will not allow unregistered installations to select 
+teams before 1970 or allow creation of custom teams.  These will 
+be enabled upon registration.

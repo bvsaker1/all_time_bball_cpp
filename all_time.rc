@@ -1,0 +1,1242 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (United States) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ALLTIME DIALOGEX 0, 0, 417, 196
+STYLE DS_SETFONT | WS_MINIMIZEBOX | WS_CAPTION | WS_SYSMENU
+CAPTION "All-Time Baseball"
+CLASS "AllTime"
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    PUSHBUTTON      "&Load",IDC_LOAD,131,175,50,14
+    PUSHBUTTON      "&New Game",IDC_NEW,183,175,50,14
+    PUSHBUTTON      "&Quit",IDC_QUIT,235,175,50,14
+    PUSHBUTTON      "Register",IDC_REGISTER,359,175,50,14
+    CONTROL         134,IDC_STATIC,"Static",SS_BITMAP | SS_CENTERIMAGE,163,13,235,148
+    CONTROL         125,IDC_STATIC,"Static",SS_BITMAP,10,13,135,147,WS_EX_TRANSPARENT
+    PUSHBUTTON      "&ReadMe",IDC_README,287,175,50,14
+    PUSHBUTTON      "&Config",IDC_CONFIG,27,175,50,14,NOT WS_VISIBLE | WS_DISABLED
+    PUSHBUTTON      "&Season",IDC_SEASON,79,175,50,14
+END
+
+IDD_PLAYBALL DIALOG 0, 0, 417, 231
+STYLE DS_SETFONT | DS_MODALFRAME | WS_MINIMIZEBOX | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "All-Time Baseball Play Ball"
+FONT 8, "MS Sans Serif"
+BEGIN
+    PUSHBUTTON      "&Pitch",IDC_PITCH,138,211,50,14
+    PUSHBUTTON      "&Manage",IDC_MANAGE_DEF,308,185,46,14
+    PUSHBUTTON      "&Save",IDC_SAVE,190,211,50,14
+    PUSHBUTTON      "&Quit",IDC_QUIT,242,211,50,14
+    GROUPBOX        "Pitcher vs. Hitter",IDC_STATIC,301,49,107,154
+    GROUPBOX        "Hitting  ---                   AB  R  H RBI",IDC_STATIC,11,49,121,156
+    COMBOBOX        IDC_PITCH_CHOICES,313,155,79,65,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_HIT_CHOICES,34,157,79,61,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "&Manage",IDC_MANAGE_OFF,26,187,44,14
+    PUSHBUTTON      "&Team Stats",IDC_STATS_OFF,70,187,50,14
+    PUSHBUTTON      "&Team Stats",IDC_STATS_DEF,354,185,47,14
+    EDITTEXT        IDC_MSG_BOARD,143,155,141,48,ES_MULTILINE | ES_AUTOVSCROLL | ES_READONLY | ES_WANTRETURN | WS_VSCROLL
+    LTEXT           " 1  2  3     4  5  6     7  8  9",IDC_STATIC,140,13,104,12,SS_CENTERIMAGE
+    LTEXT           "1927 New York Yankees",IDC_TEAM1_NAME,21,22,104,14,SS_CENTERIMAGE
+    LTEXT           "1955 Brooklyn Dodgers",IDC_TEAM2_NAME,21,34,104,14,SS_CENTERIMAGE
+    LTEXT           "R   H   E",IDC_STATIC,252,13,36,12,SS_CENTERIMAGE
+    CTEXT           "0",IDC_RUNS1,249,22,11,14,SS_CENTERIMAGE
+    CONTROL         "",IDC_PICTURE,"Static",SS_BITMAP | SS_REALSIZEIMAGE | SS_SUNKEN,155,63,116,86
+    CONTROL         130,IDC_STATIC,"Static",SS_BITMAP | SS_CENTERIMAGE,316,8,80,34
+    LTEXT           "Don Newcombe",IDC_PITCHER,315,65,79,9
+    LTEXT           "W    L    K    BAVG   ERA ",IDC_STATIC,315,78,85,9
+    LTEXT           "Hitting/Running Choices",IDC_STATIC,33,147,79,8
+    LTEXT           "Pitching Choices",IDC_STATIC,314,145,77,8
+    LTEXT           "INNING:  1 (Top)",IDC_INNING,157,51,76,9
+    LTEXT           "Outs:  0",IDC_OUTS,241,51,35,9
+    CTEXT           "0",IDC_HITS1,260,22,11,14,SS_CENTERIMAGE
+    CTEXT           "0",IDC_ERRS1,271,22,11,14,SS_CENTERIMAGE
+    CTEXT           "0",IDC_RUNS2,249,34,11,14,SS_CENTERIMAGE
+    CTEXT           "0",IDC_HITS2,260,34,11,14,SS_CENTERIMAGE
+    CTEXT           "0",IDC_ERRS2,271,34,11,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_INNT1,137,23,11,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_INNT2,146,23,11,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_INNT3,155,23,11,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_INNT4,168,22,11,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_INNT5,177,22,11,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_INNT6,186,22,11,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_INNT7,198,22,11,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_INNT8,207,22,11,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_INNT9,216,22,11,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_INNB1,137,34,11,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_INNB2,146,34,11,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_INNB3,155,34,11,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_INNB4,168,34,11,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_INNB5,177,34,11,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_INNB6,186,34,11,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_INNB7,198,34,11,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_INNB8,207,34,11,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_INNB9,216,34,11,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_LOSSES,327,85,11,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_WINS,313,85,11,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_K,339,85,14,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_BAVG,359,85,14,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_ERA,381,85,14,14,SS_CENTERIMAGE
+    LTEXT           "Roy Campanella",IDC_HITTER,316,105,79,9
+    LTEXT           "AB     R    HR    RBI   AVG",IDC_STATIC,316,118,85,9
+    CTEXT           "",IDC_RUNS,332,125,11,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_AB,314,125,15,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_HR,347,125,14,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_RBI,366,125,14,14,SS_CENTERIMAGE
+    CTEXT           "",IDC_AVG,386,125,14,14,SS_CENTERIMAGE
+    LTEXT           "Don Newcombe",IDC_HITTER1,15,63,70,9
+    LTEXT           "Don Newcombe",IDC_HITTER2,15,71,69,9
+    LTEXT           "Don Newcombe",IDC_HITTER3,15,80,69,9
+    LTEXT           "Don Newcombe",IDC_HITTER4,15,89,69,9
+    LTEXT           "Don Newcombe",IDC_HITTER5,15,97,69,9
+    LTEXT           "Don Newcombe",IDC_HITTER6,15,106,69,9
+    LTEXT           "Don Newcombe",IDC_HITTER7,15,114,69,9
+    LTEXT           "Don Newcombe",IDC_HITTER8,15,123,69,9
+    LTEXT           "Don Newcombe",IDC_HITTER9,15,132,69,9
+    CTEXT           "4",IDC_HITTER1_AB,85,62,9,9
+    CTEXT           "3",IDC_HITTER1_R,96,62,9,9
+    CTEXT           "2",IDC_HITTER1_H,106,62,9,9
+    CTEXT           "1",IDC_HITTER1_RBI,117,62,9,9
+    CTEXT           "4",IDC_HITTER2_AB,85,71,9,9
+    CTEXT           "3",IDC_HITTER2_R,96,71,9,9
+    CTEXT           "2",IDC_HITTER2_H,106,71,9,9
+    CTEXT           "1",IDC_HITTER2_RBI,117,71,9,9
+    CTEXT           "4",IDC_HITTER3_AB,85,79,9,9
+    CTEXT           "3",IDC_HITTER3_R,96,79,9,9
+    CTEXT           "2",IDC_HITTER3_H,106,79,9,9
+    CTEXT           "1",IDC_HITTER3_RBI,117,79,9,9
+    CTEXT           "4",IDC_HITTER4_AB,85,88,9,9
+    CTEXT           "3",IDC_HITTER4_R,96,88,9,9
+    CTEXT           "2",IDC_HITTER4_H,106,88,9,9
+    CTEXT           "1",IDC_HITTER4_RBI,117,88,9,9
+    CTEXT           "4",IDC_HITTER5_AB,85,97,9,9
+    CTEXT           "3",IDC_HITTER5_R,96,97,9,9
+    CTEXT           "2",IDC_HITTER5_H,106,97,9,9
+    CTEXT           "1",IDC_HITTER5_RBI,117,97,9,9
+    CTEXT           "4",IDC_HITTER6_AB,85,105,9,9
+    CTEXT           "3",IDC_HITTER6_R,96,105,9,9
+    CTEXT           "2",IDC_HITTER6_H,106,105,9,9
+    CTEXT           "1",IDC_HITTER6_RBI,117,105,9,9
+    CTEXT           "4",IDC_HITTER7_AB,85,114,9,9
+    CTEXT           "3",IDC_HITTER7_R,96,114,9,9
+    CTEXT           "2",IDC_HITTER7_H,106,114,9,9
+    CTEXT           "1",IDC_HITTER7_RBI,117,114,9,9
+    CTEXT           "4",IDC_HITTER8_AB,85,122,9,9
+    CTEXT           "3",IDC_HITTER8_R,96,122,9,9
+    CTEXT           "2",IDC_HITTER8_H,106,122,9,9
+    CTEXT           "1",IDC_HITTER8_RBI,117,122,9,9
+    CTEXT           "4",IDC_HITTER9_AB,85,131,9,9
+    CTEXT           "3",IDC_HITTER9_R,96,131,9,9
+    CTEXT           "2",IDC_HITTER9_H,106,131,9,9
+    CTEXT           "1",IDC_HITTER9_RBI,117,131,9,9
+    CTEXT           "",IDC_INNB10,233,33,11,14,SS_CENTERIMAGE | NOT WS_VISIBLE | NOT WS_GROUP
+END
+
+IDD_NEWGAME DIALOG 0, 0, 417, 196
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "All-Time Baseball  New Game"
+FONT 8, "MS Sans Serif"
+BEGIN
+    GROUPBOX        "Select Team 1",IDC_STATIC,13,7,184,161
+    LISTBOX         IDC_YEAR,23,32,41,114,LBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Year",IDC_STATIC,26,21,39,8
+    LISTBOX         IDC_TEAM,74,32,103,114,LBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Team",IDC_STATIC,78,21,52,8
+    GROUPBOX        "Select Team 2",IDC_STATIC,221,6,184,161
+    LISTBOX         IDC_YEAR2,231,32,41,114,LBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Year",IDC_STATIC,235,21,39,8
+    LISTBOX         IDC_TEAM2,282,32,103,114,LBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Team",IDC_STATIC,287,21,52,8
+    CONTROL         "Use a designated hitter",IDC_DH,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,255,179,89,10
+    CONTROL         "Single Player",IDC_SINGLEPLAYER,"Button",BS_AUTOCHECKBOX | NOT WS_VISIBLE | WS_TABSTOP,26,177,57,10
+    PUSHBUTTON      "Roster",IDC_ROSTER1,81,146,50,14
+    PUSHBUTTON      "Roster",IDC_ROSTER2,291,146,50,14
+    PUSHBUTTON      "DB Change",IDC_DBCHANGE,158,174,50,14,NOT WS_VISIBLE | WS_DISABLED
+    PUSHBUTTON      "Custom Team",IDC_CUSTOMTEAM,94,177,50,14
+END
+
+IDD_PITCHER DIALOG 0, 0, 417, 196
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "2"
+FONT 8, "MS Sans Serif"
+BEGIN
+    LTEXT           "Select A Starting Pitcher",IDC_POS_PROMPT,16,16,125,8
+    LTEXT           "AVG",IDC_STATIC,161,34,16,8
+    GROUPBOX        "Starters",IDC_STATIC,311,30,90,139
+    LTEXT           "P",IDC_STATIC,318,48,8,8
+    LTEXT           "C",IDC_STATIC,318,59,8,8
+    LTEXT           "1B",IDC_STATIC,318,70,8,8
+    LTEXT           "2B",IDC_STATIC,318,82,8,8
+    LTEXT           "3B",IDC_STATIC,318,103,8,8
+    LTEXT           "SS",IDC_STATIC,318,93,11,8
+    LTEXT           "RF",IDC_STATIC,318,136,11,8
+    LTEXT           "LF",IDC_STATIC,318,114,10,8
+    LTEXT           "CF",IDC_STATIC,318,125,10,8
+    LTEXT           "",IDC_POS_P,335,48,64,8
+    LTEXT           "",IDC_POS_C,335,59,64,8
+    LTEXT           "",IDC_POS_1B,335,70,64,8
+    LTEXT           "",IDC_POS_2B,335,81,64,8
+    LTEXT           "",IDC_POS_LF,335,114,64,8
+    LTEXT           "",IDC_POS_CF,335,125,64,8
+    LTEXT           "",IDC_POS_SS,335,92,63,8
+    LTEXT           "",IDC_POS_3B,335,103,60,8
+    LTEXT           "",IDC_POS_RF,335,136,64,8
+    LTEXT           "Not Applicable",IDC_POS_DH,335,147,64,8
+    LTEXT           "DH",IDC_STATIC,318,147,12,8
+    LTEXT           "AB",IDC_STATIC,161,44,10,8
+    LTEXT           "R",IDC_STATIC,161,54,8,8
+    LTEXT           "H",IDC_STATIC,161,64,8,8
+    LTEXT           "2B",IDC_STATIC,161,75,10,8
+    LTEXT           "HR",IDC_STATIC,228,34,12,8
+    LTEXT           "RBI",IDC_STATIC,228,44,13,8
+    LTEXT           "BB",IDC_STATIC,228,53,10,8
+    LTEXT           "K",IDC_STATIC,228,64,8,8
+    LTEXT           "SB",IDC_STATIC,228,74,10,8
+    LTEXT           "CS",IDC_STATIC,228,83,10,8
+    LTEXT           "3B",IDC_STATIC,161,84,10,8
+    LTEXT           "ERA",IDC_T_ERA,164,124,16,8
+    LTEXT           "G",IDC_T_G,164,135,8,8
+    LTEXT           "W",IDC_T_W,164,145,8,8
+    LTEXT           "L",IDC_T_L,164,155,8,8
+    LTEXT           "S",IDC_T_S,164,166,8,8
+    LTEXT           "BAVG",IDC_T_BAVG,232,124,20,8
+    LTEXT           "K",IDC_T_PK,232,135,8,8
+    LTEXT           "BB",IDC_T_PBB,232,144,10,8
+    LTEXT           "ShO",IDC_T_SHO,232,155,18,8
+    LTEXT           "IP",IDC_T_IP,232,164,8,8
+    GROUPBOX        "Batting",IDC_STATIC,151,22,141,78
+    GROUPBOX        "Pitching",IDC_GRP_PITCH,150,108,141,78
+    RTEXT           "0.00",IDC_ERA,191,124,15,8
+    RTEXT           "0",IDC_G,191,135,15,8
+    RTEXT           "0",IDC_W,191,145,15,8
+    RTEXT           "0",IDC_L,191,156,15,8
+    RTEXT           "0",IDC_S,191,167,15,8
+    RTEXT           "0",IDC_BAVG,258,124,15,8
+    RTEXT           "0",IDC_PK,258,135,15,8
+    RTEXT           "0",IDC_PBB,258,145,15,8
+    RTEXT           "0",IDC_SHO,258,156,15,8
+    RTEXT           "0",IDC_IP,258,165,15,8
+    RTEXT           ".000",IDC_AVG,191,34,15,8
+    RTEXT           "0",IDC_AB,191,45,15,8
+    RTEXT           "0",IDC_R,191,55,15,8
+    RTEXT           "0",IDC_H,191,65,15,8
+    RTEXT           "0",IDC_2B,191,75,15,8
+    RTEXT           "0",IDC_3B,191,84,15,8
+    RTEXT           "0",IDC_HR,258,33,15,8
+    RTEXT           "0",IDC_RBI,258,44,15,8
+    RTEXT           "0",IDC_BB,258,55,15,8
+    RTEXT           "0",IDC_K,258,65,15,8
+    RTEXT           "0",IDC_SB,258,74,15,8
+    RTEXT           "0",IDC_CS,258,83,15,8
+    LISTBOX         IDC_POS_LIST,15,27,115,66,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    CTEXT           "Static",IDC_TEAMNAME,113,5,182,10
+END
+
+IDD_BATORDER DIALOG 0, 0, 417, 196
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "All-Time Baseball Lineup"
+FONT 8, "MS Sans Serif"
+BEGIN
+    LTEXT           "Batting Order",IDC_POS_PROMPT,15,16,56,8
+    LTEXT           "Name",IDC_STATIC,114,30,80,8
+    LTEXT           "AVG",IDC_STATIC,200,30,16,8
+    LTEXT           "AB",IDC_STATIC,224,30,13,8
+    LTEXT           "R",IDC_STATIC,241,30,13,8
+    LTEXT           "H",IDC_STATIC,256,30,13,8
+    LTEXT           "2B",IDC_STATIC,271,30,10,8
+    LTEXT           "3B",IDC_STATIC,287,30,10,8
+    LTEXT           "HR",IDC_STATIC,303,30,12,8
+    LTEXT           "RBI",IDC_STATIC,321,30,13,8
+    LTEXT           "BB",IDC_STATIC,340,30,13,8
+    LTEXT           "K",IDC_STATIC,358,30,13,8
+    LTEXT           "SB",IDC_STATIC,373,30,13,8
+    LTEXT           "CS",IDC_STATIC,389,30,13,8
+    LTEXT           "Name",IDC_NAME_1ST,114,39,80,8
+    RTEXT           "AVG",IDC_AVG_1ST,198,39,16,8
+    RTEXT           "AB",IDC_AB_1ST,220,39,13,8
+    RTEXT           "R",IDC_R_1ST,237,39,13,8
+    RTEXT           "H",IDC_H_1ST,252,39,13,8
+    RTEXT           "2B",IDC_2B_1ST,267,39,10,8
+    RTEXT           "3B",IDC_3B_1ST,283,39,10,8
+    RTEXT           "HR",IDC_HR_1ST,299,39,12,8
+    RTEXT           "RBI",IDC_RBI_1ST,317,39,13,8
+    RTEXT           "BB",IDC_BB_1ST,337,39,13,8
+    RTEXT           "K",IDC_K_1ST,354,39,13,8
+    RTEXT           "SB",IDC_SB_1ST,369,39,13,8
+    RTEXT           "CS",IDC_CS_1ST,385,39,13,8
+    LTEXT           "Name",IDC_NAME_2ND,114,48,80,8
+    RTEXT           "AVG",IDC_AVG_2ND,198,48,16,8
+    RTEXT           "AB",IDC_AB_2ND,220,48,13,8
+    RTEXT           "R",IDC_R_2ND,237,48,13,8
+    RTEXT           "H",IDC_H_2ND,252,48,13,8
+    RTEXT           "2B",IDC_2B_2ND,267,48,10,8
+    RTEXT           "3B",IDC_3B_2ND,283,48,10,8
+    RTEXT           "HR",IDC_HR_2ND,299,48,12,8
+    RTEXT           "RBI",IDC_RBI_2ND,317,48,13,8
+    RTEXT           "BB",IDC_BB_2ND,337,48,13,8
+    RTEXT           "K",IDC_K_2ND,354,48,13,8
+    RTEXT           "SB",IDC_SB_2ND,369,48,13,8
+    RTEXT           "CS",IDC_CS_2ND,385,48,13,8
+    LTEXT           "Name",IDC_NAME_3RD,114,57,80,8
+    RTEXT           "AVG",IDC_AVG_3RD,198,57,16,8
+    RTEXT           "AB",IDC_AB_3RD,220,57,13,8
+    RTEXT           "R",IDC_R_3RD,237,57,13,8
+    RTEXT           "H",IDC_H_3RD,252,57,13,8
+    RTEXT           "2B",IDC_2B_3RD,267,57,10,8
+    RTEXT           "3B",IDC_3B_3RD,283,57,10,8
+    RTEXT           "HR",IDC_HR_3RD,299,57,12,8
+    RTEXT           "RBI",IDC_RBI_3RD,317,57,13,8
+    RTEXT           "BB",IDC_BB_3RD,337,57,13,8
+    RTEXT           "K",IDC_K_3RD,354,57,13,8
+    RTEXT           "SB",IDC_SB_3RD,369,57,13,8
+    RTEXT           "CS",IDC_CS_3RD,385,57,13,8
+    LTEXT           "Name",IDC_NAME_4TH,114,66,80,8
+    RTEXT           "AVG",IDC_AVG_4TH,198,66,16,8
+    RTEXT           "AB",IDC_AB_4TH,220,66,13,8
+    RTEXT           "R",IDC_R_4TH,237,66,13,8
+    RTEXT           "H",IDC_H_4TH,252,66,13,8
+    RTEXT           "2B",IDC_2B_4TH,267,66,10,8
+    RTEXT           "3B",IDC_3B_4TH,283,66,10,8
+    RTEXT           "HR",IDC_HR_4TH,299,66,12,8
+    RTEXT           "RBI",IDC_RBI_4TH,317,66,13,8
+    RTEXT           "BB",IDC_BB_4TH,337,66,13,8
+    RTEXT           "K",IDC_K_4TH,354,66,13,8
+    RTEXT           "SB",IDC_SB_4TH,369,66,13,8
+    RTEXT           "CS",IDC_CS_4TH,385,66,13,8
+    LTEXT           "Name",IDC_NAME_5TH,114,75,80,8
+    RTEXT           "AVG",IDC_AVG_5TH,198,75,16,8
+    RTEXT           "AB",IDC_AB_5TH,220,75,13,8
+    RTEXT           "R",IDC_R_5TH,237,75,13,8
+    RTEXT           "H",IDC_H_5TH,252,75,13,8
+    RTEXT           "2B",IDC_2B_5TH,267,75,10,8
+    RTEXT           "3B",IDC_3B_5TH,283,75,10,8
+    RTEXT           "HR",IDC_HR_5TH,299,75,12,8
+    RTEXT           "RBI",IDC_RBI_5TH,317,75,13,8
+    RTEXT           "BB",IDC_BB_5TH,337,75,13,8
+    RTEXT           "K",IDC_K_5TH,354,75,13,8
+    RTEXT           "SB",IDC_SB_5TH,369,75,13,8
+    RTEXT           "CS",IDC_CS_5TH,385,75,13,8
+    LTEXT           "Name",IDC_NAME_6TH,114,84,80,8
+    RTEXT           "AVG",IDC_AVG_6TH,198,84,16,8
+    RTEXT           "AB",IDC_AB_6TH,220,84,13,8
+    RTEXT           "R",IDC_R_6TH,237,84,13,8
+    RTEXT           "H",IDC_H_6TH,252,84,13,8
+    RTEXT           "2B",IDC_2B_6TH,267,84,10,8
+    RTEXT           "3B",IDC_3B_6TH,283,84,10,8
+    RTEXT           "HR",IDC_HR_6TH,299,84,12,8
+    RTEXT           "RBI",IDC_RBI_6TH,317,84,13,8
+    RTEXT           "BB",IDC_BB_6TH,337,84,13,8
+    RTEXT           "K",IDC_K_6TH,354,84,13,8
+    RTEXT           "SB",IDC_SB_6TH,369,84,13,8
+    RTEXT           "CS",IDC_CS_6TH,385,84,13,8
+    LTEXT           "Name",IDC_NAME_7TH,114,93,80,8
+    RTEXT           "AVG",IDC_AVG_7TH,198,93,16,8
+    RTEXT           "AB",IDC_AB_7TH,220,93,13,8
+    RTEXT           "R",IDC_R_7TH,237,93,13,8
+    RTEXT           "H",IDC_H_7TH,252,93,13,8
+    RTEXT           "2B",IDC_2B_7TH,267,93,10,8
+    RTEXT           "3B",IDC_3B_7TH,283,93,10,8
+    RTEXT           "HR",IDC_HR_7TH,299,93,12,8
+    RTEXT           "RBI",IDC_RBI_7TH,317,93,13,8
+    RTEXT           "BB",IDC_BB_7TH,337,93,13,8
+    RTEXT           "K",IDC_K_7TH,354,93,13,8
+    RTEXT           "SB",IDC_SB_7TH,369,93,13,8
+    RTEXT           "CS",IDC_CS_7TH,385,93,13,8
+    LTEXT           "Name",IDC_NAME_8TH,114,102,80,8
+    RTEXT           "AVG",IDC_AVG_8TH,198,102,16,8
+    RTEXT           "AB",IDC_AB_8TH,220,102,13,8
+    RTEXT           "R",IDC_R_8TH,237,102,13,8
+    RTEXT           "H",IDC_H_8TH,252,102,13,8
+    RTEXT           "2B",IDC_2B_8TH,267,102,10,8
+    RTEXT           "3B",IDC_3B_8TH,283,102,10,8
+    RTEXT           "HR",IDC_HR_8TH,299,102,12,8
+    RTEXT           "RBI",IDC_RBI_8TH,317,102,13,8
+    RTEXT           "BB",IDC_BB_8TH,337,102,13,8
+    RTEXT           "K",IDC_K_8TH,354,102,13,8
+    RTEXT           "SB",IDC_SB_8TH,369,102,13,8
+    RTEXT           "CS",IDC_CS_8TH,385,102,13,8
+    LTEXT           "Name",IDC_NAME_9TH,114,111,80,8
+    RTEXT           "AVG",IDC_AVG_9TH,198,111,16,8
+    RTEXT           "AB",IDC_AB_9TH,220,111,13,8
+    RTEXT           "R",IDC_R_9TH,237,111,13,8
+    RTEXT           "H",IDC_H_9TH,252,111,13,8
+    RTEXT           "2B",IDC_2B_9TH,267,111,10,8
+    RTEXT           "3B",IDC_3B_9TH,283,111,10,8
+    RTEXT           "HR",IDC_HR_9TH,299,111,12,8
+    RTEXT           "RBI",IDC_RBI_9TH,317,111,13,8
+    RTEXT           "BB",IDC_BB_9TH,337,111,13,8
+    RTEXT           "K",IDC_K_9TH,354,111,13,8
+    RTEXT           "SB",IDC_SB_9TH,369,111,13,8
+    RTEXT           "CS",IDC_CS_9TH,385,111,13,8
+    GROUPBOX        "Batting",IDC_STATIC,103,15,301,122
+    LISTBOX         IDC_POS_LIST,15,27,72,80,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Up",IDC_UP,14,118,38,14
+    PUSHBUTTON      "Down",IDC_DOWN,52,118,38,14
+    CTEXT           "Static",IDC_TEAMNAME,112,3,183,9
+END
+
+IDD_MANAGE DIALOG 0, 0, 417, 223
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "All-Time Baseball Lineup"
+FONT 8, "MS Sans Serif"
+BEGIN
+    LTEXT           "Select A Starting Pitcher",IDC_POS_PROMPT,17,99,127,8
+    LTEXT           "AVG",IDC_STATIC,172,27,16,8
+    GROUPBOX        "Players In Game",IDC_STATIC,318,30,90,139
+    LTEXT           "P",IDC_STATIC,325,48,8,8
+    LTEXT           "C",IDC_STATIC,325,59,8,8
+    LTEXT           "1B",IDC_STATIC,325,70,8,8
+    LTEXT           "2B",IDC_STATIC,325,82,8,8
+    LTEXT           "3B",IDC_STATIC,325,103,8,8
+    LTEXT           "SS",IDC_STATIC,325,93,11,8
+    LTEXT           "RF",IDC_STATIC,325,136,11,8
+    LTEXT           "LF",IDC_STATIC,325,114,10,8
+    LTEXT           "CF",IDC_STATIC,325,125,10,8
+    LTEXT           "",IDC_POS_P,342,48,64,8
+    LTEXT           "",IDC_POS_C,342,59,64,8
+    LTEXT           "",IDC_POS_1B,342,70,64,8
+    LTEXT           "",IDC_POS_2B,342,81,64,8
+    LTEXT           "",IDC_POS_LF,342,114,64,8
+    LTEXT           "",IDC_POS_CF,342,125,64,8
+    LTEXT           "",IDC_POS_SS,342,92,63,8
+    LTEXT           "",IDC_POS_3B,342,103,60,8
+    LTEXT           "",IDC_POS_RF,342,136,64,8
+    LTEXT           "Not Applicable",IDC_POS_DH,342,147,64,8
+    LTEXT           "DH",IDC_STATIC,325,147,12,8
+    LTEXT           "AB",IDC_STATIC,172,37,10,8
+    LTEXT           "R",IDC_STATIC,172,47,8,8
+    LTEXT           "H",IDC_STATIC,172,57,8,8
+    LTEXT           "2B",IDC_STATIC,172,68,10,8
+    LTEXT           "HR",IDC_STATIC,239,27,12,8
+    LTEXT           "RBI",IDC_STATIC,239,37,13,8
+    LTEXT           "BB",IDC_STATIC,239,46,10,8
+    LTEXT           "K",IDC_STATIC,239,57,8,8
+    LTEXT           "SB",IDC_STATIC,239,67,10,8
+    LTEXT           "CS",IDC_STATIC,239,76,10,8
+    LTEXT           "3B",IDC_STATIC,172,77,10,8
+    LTEXT           "ERA",IDC_T_ERA,175,119,16,8
+    LTEXT           "G",IDC_T_G,175,130,8,8
+    LTEXT           "W",IDC_T_W,175,140,8,8
+    LTEXT           "L",IDC_T_L,175,150,8,8
+    LTEXT           "S",IDC_T_S,175,161,8,8
+    LTEXT           "ShO",IDC_T_SHO,243,119,15,8
+    LTEXT           "K",IDC_T_PK,243,130,8,8
+    LTEXT           "BB",IDC_T_PBB,243,139,10,8
+    LTEXT           "BAVG",IDC_T_BAVG,243,150,20,8
+    LTEXT           "IP",IDC_T_IP,243,159,8,8
+    GROUPBOX        "Batting",IDC_STATIC,162,15,141,78
+    GROUPBOX        "Pitching",IDC_GRP_PITCH,161,103,141,78
+    RTEXT           "0.00",IDC_ERA,194,119,23,8
+    RTEXT           "0",IDC_G,202,130,15,8
+    RTEXT           "0",IDC_W,202,140,15,8
+    RTEXT           "0",IDC_L,202,151,15,8
+    RTEXT           "0",IDC_S,202,162,15,8
+    RTEXT           "0",IDC_SHO,269,119,15,8
+    RTEXT           "0",IDC_PK,269,130,15,8
+    RTEXT           "0",IDC_PBB,269,140,15,8
+    RTEXT           "0",IDC_BAVG,269,151,15,8
+    RTEXT           "0",IDC_IP,269,160,15,8
+    RTEXT           ".000",IDC_AVG,202,27,15,8
+    RTEXT           "0",IDC_AB,202,38,15,8
+    RTEXT           "0",IDC_R,202,48,15,8
+    RTEXT           "0",IDC_H,202,58,15,8
+    RTEXT           "0",IDC_2B,202,68,15,8
+    RTEXT           "0",IDC_3B,202,77,15,8
+    RTEXT           "0",IDC_HR,269,26,15,8
+    RTEXT           "0",IDC_RBI,269,37,15,8
+    RTEXT           "0",IDC_BB,269,48,15,8
+    RTEXT           "0",IDC_K,269,58,15,8
+    RTEXT           "0",IDC_SB,269,67,15,8
+    RTEXT           "0",IDC_CS,269,76,15,8
+    LISTBOX         IDC_POS_LIST,17,110,115,66,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    CTEXT           "Static",IDC_TEAMNAME,113,5,182,10
+    COMBOBOX        IDC_POSITION,17,34,115,56,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Who To Replace",IDC_STATIC,17,22,116,8
+    PUSHBUTTON      "OK",IDOK,158,202,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,211,202,50,14
+END
+
+IDD_TEAM_STATS DIALOG 0, 0, 441, 303
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "All-Time Baseball Lineup"
+FONT 8, "MS Sans Serif"
+BEGIN
+    LTEXT           "Name",IDC_STATIC,24,30,80,8
+    LTEXT           "AVG",IDC_STATIC,108,30,16,8
+    LTEXT           "AB",IDC_STATIC,137,30,13,8
+    LTEXT           "R",IDC_STATIC,165,30,13,8
+    LTEXT           "H",IDC_STATIC,191,30,13,8
+    LTEXT           "2B",IDC_STATIC,215,30,10,8
+    LTEXT           "3B",IDC_STATIC,241,30,10,8
+    LTEXT           "HR",IDC_STATIC,267,30,12,8
+    LTEXT           "RBI",IDC_STATIC,294,30,13,8
+    LTEXT           "BB",IDC_STATIC,322,30,13,8
+    LTEXT           "K",IDC_STATIC,350,30,13,8
+    LTEXT           "SB",IDC_STATIC,372,30,13,8
+    LTEXT           "CS",IDC_STATIC,399,30,13,8
+    GROUPBOX        "Hitting",IDC_STATIC,16,12,410,262
+    CTEXT           "Static",IDC_TEAMNAME,124,3,183,9
+    PUSHBUTTON      "Next",IDC_NEXT,169,282,50,14,NOT WS_VISIBLE | WS_DISABLED
+    LTEXT           "",IDC_STAT1,108,46,308,8
+    LTEXT           "",IDC_STAT_NAME1,24,46,80,8
+    LTEXT           "",IDC_STAT_NAME2,24,55,80,8
+    LTEXT           "",IDC_STAT_NAME3,24,64,80,8
+    LTEXT           "",IDC_STAT_NAME4,24,73,80,8
+    LTEXT           "",IDC_STAT_NAME5,24,82,80,8
+    LTEXT           "",IDC_STAT_NAME6,24,91,80,8
+    LTEXT           "",IDC_STAT_NAME7,24,100,80,8
+    LTEXT           "",IDC_STAT_NAME8,24,109,80,8
+    LTEXT           "",IDC_STAT_NAME9,24,118,80,8
+    LTEXT           "",IDC_STAT_NAME10,24,127,80,8
+    LTEXT           "",IDC_STAT_NAME11,24,136,80,8
+    LTEXT           "",IDC_STAT_NAME12,24,145,80,8
+    LTEXT           "",IDC_STAT_NAME13,24,154,80,8
+    LTEXT           "",IDC_STAT_NAME14,24,163,80,8
+    LTEXT           "",IDC_STAT_NAME15,24,172,80,8
+    LTEXT           "",IDC_STAT_NAME16,24,181,80,8
+    LTEXT           "",IDC_STAT_NAME17,24,190,80,8
+    LTEXT           "",IDC_STAT_NAME18,24,199,80,8
+    LTEXT           "",IDC_STAT_NAME19,24,208,80,8
+    LTEXT           "",IDC_STAT_NAME20,24,217,80,8
+    LTEXT           "",IDC_STAT2,108,55,308,8
+    LTEXT           "",IDC_STAT3,108,64,308,8
+    LTEXT           "",IDC_STAT4,108,73,308,8
+    LTEXT           "",IDC_STAT5,108,82,308,8
+    LTEXT           "",IDC_STAT6,108,91,308,8
+    LTEXT           "",IDC_STAT7,108,100,308,8
+    LTEXT           "",IDC_STAT8,108,109,308,8
+    LTEXT           "",IDC_STAT9,108,118,308,8
+    LTEXT           "",IDC_STAT10,108,127,308,8
+    LTEXT           "",IDC_STAT11,108,136,308,8
+    LTEXT           "",IDC_STAT12,108,145,308,8
+    LTEXT           "",IDC_STAT13,108,154,308,8
+    LTEXT           "",IDC_STAT14,108,163,308,8
+    LTEXT           "",IDC_STAT15,108,172,308,8
+    LTEXT           "",IDC_STAT16,108,181,308,8
+    LTEXT           "",IDC_STAT17,108,190,308,8
+    LTEXT           "",IDC_STAT18,108,199,308,8
+    LTEXT           "",IDC_STAT19,108,208,308,8
+    LTEXT           "",IDC_STAT20,108,217,308,8
+    LTEXT           "",IDC_STAT21,108,226,308,8
+    LTEXT           "",IDC_STAT22,108,235,308,8
+    LTEXT           "",IDC_STAT23,108,244,308,8
+    LTEXT           "",IDC_STAT24,108,253,308,8
+    LTEXT           "",IDC_STAT25,108,262,308,8
+    LTEXT           "",IDC_STAT_NAME21,24,226,80,8
+    LTEXT           "",IDC_STAT_NAME22,24,235,80,8
+    LTEXT           "",IDC_STAT_NAME23,24,244,80,8
+    LTEXT           "",IDC_STAT_NAME24,24,253,80,8
+    LTEXT           "",IDC_STAT_NAME25,24,262,80,8
+    PUSHBUTTON      "Pitching",IDC_PITCHING,222,282,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,274,282,50,14
+    PUSHBUTTON      "Previous",IDC_PREV,117,282,50,14,NOT WS_VISIBLE | WS_DISABLED
+END
+
+IDD_TEAM_PITCHING DIALOG 0, 0, 441, 303
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "All-Time Baseball Lineup"
+FONT 8, "MS Sans Serif"
+BEGIN
+    LTEXT           "Name",IDC_STATIC,24,30,80,8
+    LTEXT           "ERA",IDC_STATIC,108,30,16,8
+    CTEXT           "G",IDC_STATIC,135,30,13,8
+    CTEXT           "W",IDC_STATIC,163,30,13,8
+    CTEXT           "L",IDC_STATIC,189,30,13,8
+    CTEXT           "S",IDC_STATIC,213,30,10,8
+    CTEXT           "ShO",IDC_STATIC,239,30,15,8
+    CTEXT           "K",IDC_STATIC,267,30,12,8
+    CTEXT           "BB",IDC_STATIC,294,30,13,8
+    CTEXT           "ER",IDC_STATIC,322,30,13,8
+    CTEXT           "IP",IDC_STATIC,349,30,13,8
+    CTEXT           "BAVG",IDC_STATIC,370,30,20,8
+    GROUPBOX        "Pitching",IDC_STATIC,12,12,410,262
+    CTEXT           "Static",IDC_TEAMNAME,124,3,183,9
+    PUSHBUTTON      "Next",IDC_NEXT,168,282,50,14,NOT WS_VISIBLE | WS_DISABLED
+    LTEXT           "",IDC_STAT1,108,46,308,8
+    LTEXT           "",IDC_STAT_NAME1,24,46,80,8
+    LTEXT           "",IDC_STAT_NAME2,24,55,80,8
+    LTEXT           "",IDC_STAT_NAME3,24,64,80,8
+    LTEXT           "",IDC_STAT_NAME4,24,73,80,8
+    LTEXT           "",IDC_STAT_NAME5,24,82,80,8
+    LTEXT           "",IDC_STAT_NAME6,24,91,80,8
+    LTEXT           "",IDC_STAT_NAME7,24,100,80,8
+    LTEXT           "",IDC_STAT_NAME8,24,109,80,8
+    LTEXT           "",IDC_STAT_NAME9,24,118,80,8
+    LTEXT           "",IDC_STAT_NAME10,24,127,80,8
+    LTEXT           "",IDC_STAT_NAME11,24,136,80,8
+    LTEXT           "",IDC_STAT_NAME12,24,145,80,8
+    LTEXT           "",IDC_STAT_NAME13,24,154,80,8
+    LTEXT           "",IDC_STAT_NAME14,24,163,80,8
+    LTEXT           "",IDC_STAT_NAME15,24,172,80,8
+    LTEXT           "",IDC_STAT_NAME16,24,181,80,8
+    LTEXT           "",IDC_STAT_NAME17,24,190,80,8
+    LTEXT           "",IDC_STAT_NAME18,24,199,80,8
+    LTEXT           "",IDC_STAT_NAME19,24,208,80,8
+    LTEXT           "",IDC_STAT_NAME20,24,217,80,8
+    LTEXT           "",IDC_STAT2,108,55,308,8
+    LTEXT           "",IDC_STAT3,108,64,308,8
+    LTEXT           "",IDC_STAT4,108,73,308,8
+    LTEXT           "",IDC_STAT5,108,82,308,8
+    LTEXT           "",IDC_STAT6,108,91,308,8
+    LTEXT           "",IDC_STAT7,108,100,308,8
+    LTEXT           "",IDC_STAT8,108,109,308,8
+    LTEXT           "",IDC_STAT9,108,118,308,8
+    LTEXT           "",IDC_STAT10,108,127,308,8
+    LTEXT           "",IDC_STAT11,108,136,308,8
+    LTEXT           "",IDC_STAT12,108,145,308,8
+    LTEXT           "",IDC_STAT13,108,154,308,8
+    LTEXT           "",IDC_STAT14,108,163,308,8
+    LTEXT           "",IDC_STAT15,108,172,308,8
+    LTEXT           "",IDC_STAT16,108,181,308,8
+    LTEXT           "",IDC_STAT17,108,190,308,8
+    LTEXT           "",IDC_STAT18,108,199,308,8
+    LTEXT           "",IDC_STAT19,108,208,308,8
+    LTEXT           "",IDC_STAT20,108,217,308,8
+    LTEXT           "",IDC_STAT21,108,226,308,8
+    LTEXT           "",IDC_STAT22,108,235,308,8
+    LTEXT           "",IDC_STAT23,108,244,308,8
+    LTEXT           "",IDC_STAT24,108,253,308,8
+    LTEXT           "",IDC_STAT25,108,262,308,8
+    LTEXT           "",IDC_STAT_NAME21,24,226,80,8
+    LTEXT           "",IDC_STAT_NAME22,24,235,80,8
+    LTEXT           "",IDC_STAT_NAME23,24,244,80,8
+    LTEXT           "",IDC_STAT_NAME24,24,253,80,8
+    LTEXT           "",IDC_STAT_NAME25,24,262,80,8
+    PUSHBUTTON      "Hitting",IDC_HITTING,220,282,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,272,282,50,14
+    PUSHBUTTON      "Previous",IDC_PREV,116,282,50,14,NOT WS_VISIBLE | WS_DISABLED
+END
+
+IDD_DB_FIX DIALOG 0, 0, 550, 326
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "All-Time Baseball  Database Change"
+FONT 8, "MS Sans Serif"
+BEGIN
+    GROUPBOX        "Select Destination Team",IDC_STATIC,16,206,178,110
+    LISTBOX         IDC_YEAR,29,33,40,80,LBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Year",IDC_STATIC,32,22,39,8
+    LISTBOX         IDC_TEAM,81,34,101,75,LBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Team",IDC_STATIC,84,21,52,8
+    LISTBOX         IDC_PLAYER,42,129,101,66,LBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Player",IDC_STATIC,45,116,43,8
+    GROUPBOX        "Player Stats",IDC_STATIC,209,21,314,261
+    EDITTEXT        IDC_TEAMNAME,423,35,79,11,ES_AUTOHSCROLL
+    LTEXT           "Team Name",IDC_STATIC,367,35,40,8
+    LTEXT           "AVG",IDC_STATIC,223,33,16,8
+    LTEXT           "G",IDC_STATIC,223,50,8,8
+    LTEXT           "BB",IDC_STATIC,223,196,10,8
+    LTEXT           "AB",IDC_STATIC,223,70,10,8
+    LTEXT           "R",IDC_STATIC,223,88,8,8
+    LTEXT           "H",IDC_STATIC,223,106,8,8
+    LTEXT           "2B",IDC_STATIC,223,124,10,8
+    LTEXT           "3B",IDC_STATIC,223,144,10,8
+    LTEXT           "HR",IDC_STATIC,223,159,12,8
+    LTEXT           "RBI",IDC_STATIC,223,178,13,8
+    LTEXT           "SB",IDC_STATIC,223,232,10,8
+    LTEXT           "CS",IDC_STATIC,223,250,10,8
+    LTEXT           "K",IDC_STATIC,223,213,8,8
+    LTEXT           "ERA",IDC_STATIC,283,35,16,8
+    LTEXT           "W",IDC_STATIC,283,56,8,8
+    LTEXT           "L",IDC_STATIC,283,77,8,8
+    LTEXT           "S",IDC_STATIC,283,98,8,8
+    LTEXT           "G",IDC_STATIC,283,119,8,8
+    LTEXT           "Sho",IDC_STATIC,283,140,14,8
+    LTEXT           "ER",IDC_STATIC,283,161,11,8
+    LTEXT           "IP",IDC_STATIC,283,182,8,8
+    LTEXT           "BB",IDC_STATIC,283,203,10,8
+    LTEXT           "K",IDC_STATIC,283,224,8,8
+    LTEXT           "BAVG",IDC_STATIC,283,245,20,8
+    LTEXT           "Player Name",IDC_STATIC,383,97,41,8
+    EDITTEXT        IDC_PLAYERNAME,439,97,79,11,ES_AUTOHSCROLL
+    PUSHBUTTON      "New Player",IDC_NEW,403,255,50,14
+    PUSHBUTTON      "Delete Player",IDC_DELETE,457,254,50,14
+    EDITTEXT        IDC_AVG,244,31,22,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_G,244,49,22,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_AB,244,67,22,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_R,244,85,22,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_H,244,103,22,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_2B,244,121,22,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_3B,244,139,22,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_HR,244,157,22,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_RBI,244,175,22,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_BB,244,193,22,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_K,244,211,22,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_SB,244,229,22,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_CS,244,247,22,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ERA,306,32,22,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_W,306,53,22,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_L,306,74,22,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_S,306,95,22,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_PG,306,116,22,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_SHO,306,137,22,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ER,306,158,22,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_IP,306,179,22,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_PBB,306,200,22,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_PK,306,221,22,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_BAVG,306,242,22,13,ES_AUTOHSCROLL
+    CONTROL         "Pitcher",IDC_PITCHER,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,361,126,38,10
+    CONTROL         "Catcher",IDC_CATCHER,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,361,142,41,10
+    CONTROL         "Short",IDC_SHORT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,361,190,33,10
+    CONTROL         "First",IDC_FIRST,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,361,158,29,10
+    CONTROL         "Second",IDC_SECOND,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,361,174,41,10
+    CONTROL         "Third",IDC_THIRD,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,361,206,32,10
+    CONTROL         "Outfield",IDC_OUTFIELD,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,361,222,40,10
+    PUSHBUTTON      "Save",IDC_SAVE,358,292,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,420,292,50,14
+    GROUPBOX        "Select Source Team",IDC_STATIC,17,10,177,187
+    LISTBOX         IDC_YEAR2,28,233,40,78,LBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Year",IDC_STATIC,30,222,39,8
+    LISTBOX         IDC_TEAM2,80,234,101,76,LBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Team",IDC_STATIC,82,221,52,8
+    PUSHBUTTON      "New Team",IDC_NEWTEAM,377,56,50,14
+    PUSHBUTTON      "Delete Team",IDC_DELETETEAM,431,56,50,14
+    GROUPBOX        "",IDC_STATIC,362,25,145,59
+    PUSHBUTTON      "Move Player",IDC_MOVE,349,255,50,14
+END
+
+IDD_ABOUT DIALOGEX 0, 0, 170, 162
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "About All-Time Baseball"
+FONT 8, "MS Sans Serif", 0, 0, 0x0
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,113,141,50,14
+    CTEXT           "Sakersoft All-Time Baseball",-1,32,18,106,8
+    CTEXT           "Version 1.5",-1,32,36,106,8
+    LTEXT           "Copyright (C) 2000-2014 Sakersoft",-1,32,54,114,8
+    LTEXT           "License #:",IDC_LICENSE,32,90,106,8
+    LTEXT           "http://www.Sakersoft.com\nfor registration and other inquiries",-1,32,108,112,23
+    LTEXT           "Registered to: ",IDC_NAME,32,72,112,8
+END
+
+IDD_REGISTER DIALOG 0, 0, 187, 150
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "All-Time Baseball Registration"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,76,129,50,14
+    EDITTEXT        IDC_NAME,43,59,115,14,ES_AUTOHSCROLL
+    LTEXT           "Enter name here:",-1,43,47,80,8
+    EDITTEXT        IDC_LICENSE,43,98,116,14,ES_UPPERCASE | ES_AUTOHSCROLL
+    LTEXT           "Enter license # here:",-1,43,87,80,8
+    PUSHBUTTON      "Cancel",IDCANCEL,130,129,50,14
+    LTEXT           "The license number is obtained at http://www.sakersoft.com when the product is purchased.",-1,45,13,115,30
+END
+
+IDD_LICENSE DIALOG 0, 0, 278, 177
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Sakersoft All-Time Baseball License"
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_EDIT1,27,28,222,109,ES_MULTILINE | ES_READONLY | WS_VSCROLL
+    LTEXT           "License Agreement",IDC_STATIC,27,12,81,8
+    DEFPUSHBUTTON   "Cancel",IDCANCEL,220,154,50,14
+    PUSHBUTTON      "I Agree",IDOK,168,154,50,14
+END
+
+IDD_README DIALOG 0, 0, 278, 271
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Sakersoft All-Time Baseball Readme File"
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_EDIT1,15,13,247,222,ES_MULTILINE | ES_READONLY | WS_VSCROLL
+    PUSHBUTTON      "OK",IDOK,213,248,50,14
+END
+
+IDD_GAMELOG DIALOG 0, 0, 481, 303
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "All-Time Baseball Game Log"
+FONT 8, "Courier New"
+BEGIN
+    CTEXT           "Game Over",IDC_GAMESTATS,148,8,183,9
+    EDITTEXT        IDC_GAMELOG,14,28,452,232,ES_MULTILINE | ES_AUTOVSCROLL | ES_READONLY | WS_VSCROLL
+    PUSHBUTTON      "Replay Game",IDC_REPLAY,189,281,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,241,281,50,14
+END
+
+IDD_CONFIG DIALOG 0, 0, 278, 271
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Sakersoft All-Time Baseball Config"
+FONT 8, "MS Sans Serif"
+BEGIN
+    PUSHBUTTON      "OK",IDOK,213,248,50,14
+    PUSHBUTTON      "Edit Teams",IDC_BUTTON1,57,73,50,14
+END
+
+IDD_CUSTOMTEAM DIALOG 0, 0, 550, 326
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Create Team"
+FONT 8, "MS Sans Serif"
+BEGIN
+    GROUPBOX        "Select Custom Team",IDC_STATIC,16,208,183,108
+    LISTBOX         IDC_YEAR,29,33,40,55,LBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Year",IDC_STATIC,32,22,39,8
+    LISTBOX         IDC_TEAM,81,34,101,58,LBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Team",IDC_STATIC,84,21,52,8
+    GROUPBOX        "Custom Team",IDC_CUSTOMGRP,416,9,122,274
+    EDITTEXT        IDC_CUSTOMNAME,30,275,150,11,ES_AUTOHSCROLL
+    LTEXT           "AVG",IDC_STATIC,223,40,16,8
+    LTEXT           "G",IDC_STATIC,223,57,8,8
+    LTEXT           "BB",IDC_STATIC,223,203,10,8
+    LTEXT           "AB",IDC_STATIC,223,77,10,8
+    LTEXT           "R",IDC_STATIC,223,95,8,8
+    LTEXT           "H",IDC_STATIC,223,113,8,8
+    LTEXT           "2B",IDC_STATIC,223,131,10,8
+    LTEXT           "3B",IDC_STATIC,223,151,10,8
+    LTEXT           "HR",IDC_STATIC,223,166,12,8
+    LTEXT           "RBI",IDC_STATIC,223,185,13,8
+    LTEXT           "SB",IDC_STATIC,223,239,10,8
+    LTEXT           "CS",IDC_STATIC,223,257,10,8
+    LTEXT           "K",IDC_STATIC,223,220,8,8
+    LTEXT           "ERA",IDC_STATIC,283,42,16,8
+    LTEXT           "W",IDC_STATIC,283,63,8,8
+    LTEXT           "L",IDC_STATIC,283,84,8,8
+    LTEXT           "S",IDC_STATIC,283,105,8,8
+    LTEXT           "G",IDC_STATIC,283,126,8,8
+    LTEXT           "Sho",IDC_STATIC,283,147,14,8
+    LTEXT           "ER",IDC_STATIC,283,168,11,8
+    LTEXT           "IP",IDC_STATIC,283,189,8,8
+    LTEXT           "BB",IDC_STATIC,283,210,10,8
+    LTEXT           "K",IDC_STATIC,283,231,8,8
+    LTEXT           "BAVG",IDC_STATIC,283,252,20,8
+    LTEXT           "Team Players",IDC_STATIC,427,114,44,8
+    PUSHBUTTON      "Add Player",IDC_ADDPLAYER,426,255,50,14
+    PUSHBUTTON      "Delete Player",IDC_DELETEPLAYER,480,255,50,14
+    EDITTEXT        IDC_AVG,244,38,22,13,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_G,244,56,22,13,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_AB,244,74,22,13,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_R,244,92,22,13,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_H,244,110,22,13,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_2B,244,128,22,13,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_3B,244,146,22,13,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_HR,244,164,22,13,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_RBI,244,182,22,13,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_BB,244,200,22,13,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_K,244,218,22,13,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_SB,244,236,22,13,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_CS,244,254,22,13,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_ERA,306,39,22,13,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_W,306,60,22,13,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_L,306,81,22,13,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_S,306,102,22,13,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_PG,306,123,22,13,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_SHO,306,144,22,13,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_ER,306,165,22,13,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_IP,306,186,22,13,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_PBB,306,207,22,13,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_PK,306,228,22,13,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_BAVG,306,249,22,13,ES_AUTOHSCROLL | WS_DISABLED
+    CONTROL         "Pitcher",IDC_PITCHER,"Button",BS_AUTOCHECKBOX | WS_DISABLED | WS_TABSTOP,350,39,38,10
+    CONTROL         "Catcher",IDC_CATCHER,"Button",BS_AUTOCHECKBOX | WS_DISABLED | WS_TABSTOP,350,55,41,10
+    CONTROL         "Short",IDC_SHORT,"Button",BS_AUTOCHECKBOX | WS_DISABLED | WS_TABSTOP,350,103,33,10
+    CONTROL         "First",IDC_FIRST,"Button",BS_AUTOCHECKBOX | WS_DISABLED | WS_TABSTOP,350,71,29,10
+    CONTROL         "Second",IDC_SECOND,"Button",BS_AUTOCHECKBOX | WS_DISABLED | WS_TABSTOP,350,87,41,10
+    CONTROL         "Third",IDC_THIRD,"Button",BS_AUTOCHECKBOX | WS_DISABLED | WS_TABSTOP,350,119,32,10
+    CONTROL         "Outfield",IDC_OUTFIELD,"Button",BS_AUTOCHECKBOX | WS_DISABLED | WS_TABSTOP,350,135,40,10
+    PUSHBUTTON      "Save",IDC_SAVEDB,429,301,50,14
+    PUSHBUTTON      "Done",IDCANCEL,485,301,50,14
+    GROUPBOX        "Find Player",IDC_STATIC,17,10,182,190
+    LTEXT           "Team",IDC_STATIC,32,222,52,8
+    PUSHBUTTON      "New Team",IDC_NEWTEAM,81,294,50,14
+    PUSHBUTTON      "Delete Team",IDC_DELETETEAM,135,294,50,14
+    LISTBOX         IDC_CUSTOMPLAYERS,426,125,101,116,LBS_SORT | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_FINDPLAYER,31,177,104,11,ES_AUTOHSCROLL
+    LTEXT           "Search for Player",IDC_STATIC,34,164,55,8
+    PUSHBUTTON      "Find Player",IDC_FINDBTN,142,176,50,14
+    PUSHBUTTON      "Rename Team",IDC_RENAMETEAM,26,294,50,14
+    COMBOBOX        IDC_CUSTOMTEAMS,30,234,154,55,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LISTBOX         IDC_PLAYER,87,106,101,52,LBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Team Players",IDC_STATIC,90,92,43,8
+    LTEXT           "New Team Name",IDC_STATIC,30,260,52,8
+    GROUPBOX        "Player_Name Info",IDC_PLAYERNAME,211,10,188,274
+    LTEXT           "Position Counts",IDC_STATIC,423,28,86,8
+    LTEXT           "Pitcher:",IDC_STATIC,424,43,29,8
+    LTEXT           "Catcher:",IDC_STATIC,424,57,28,8
+    LTEXT           "Second:",IDC_STATIC,424,87,31,8
+    LTEXT           "First:",IDC_STATIC,424,72,27,8
+    LTEXT           "Shortstop:",IDC_SS,485,43,34,8
+    LTEXT           "Third:",IDC_THIRDBASE,485,57,20,8
+    LTEXT           "Outfield:",IDC_STATIC,485,72,27,8
+    LTEXT           "0",IDC_POS1,457,43,8,8
+    LTEXT           "0",IDC_POS6,521,43,8,8
+    LTEXT           "0",IDC_POS5,521,56,8,8
+    LTEXT           "0",IDC_POS7,521,71,8,8
+    LTEXT           "0",IDC_POS2,457,57,8,8
+    LTEXT           "0",IDC_POS3,457,72,8,8
+    LTEXT           "0",IDC_POS4,457,87,8,8
+    PUSHBUTTON      "All Teams",IDC_ALLTEAMS,27,90,50,14
+END
+
+IDD_SEASON DIALOG 0, 0, 417, 196
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "All-Time Baseball  Season Info"
+FONT 8, "MS Sans Serif"
+BEGIN
+    GROUPBOX        "Select Season Team",-1,13,7,184,161
+    LISTBOX         IDC_TEAM,25,32,161,114,LBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Team ( W - L )",-1,29,21,90,8
+    GROUPBOX        "Select a Season Game",-1,221,6,184,161
+    LISTBOX         IDC_GAME,231,32,164,114,WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Games ( Score )",-1,235,21,98,8
+    PUSHBUTTON      "Stats",IDC_STATS,81,146,50,14
+    PUSHBUTTON      "Game Log",IDC_LOG,291,146,50,14
+    PUSHBUTTON      "Cancel",IDC_CANCEL,236,172,50,14
+    PUSHBUTTON      "OK",IDC_OK,184,172,50,14
+    CONTROL         "Enable Season",IDC_ENABLE_SEASON,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,178,91,8
+    PUSHBUTTON      "Reset Season",IDC_RESET,132,172,50,14
+END
+
+IDD_SEASON_TEAM_PITCHING DIALOG 0, 0, 441, 303
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "All-Time Baseball Lineup"
+FONT 8, "MS Sans Serif"
+BEGIN
+    LTEXT           "Name",IDC_STATIC,24,30,80,8
+    LTEXT           "ERA",IDC_STATIC,108,30,16,8
+    CTEXT           "G",IDC_STATIC,135,30,13,8
+    CTEXT           "W",IDC_STATIC,163,30,13,8
+    CTEXT           "L",IDC_STATIC,189,30,13,8
+    CTEXT           "S",IDC_STATIC,213,30,10,8
+    CTEXT           "ShO",IDC_STATIC,239,30,15,8
+    CTEXT           "K",IDC_STATIC,267,30,12,8
+    CTEXT           "BB",IDC_STATIC,294,30,13,8
+    CTEXT           "ER",IDC_STATIC,322,30,13,8
+    CTEXT           "IP",IDC_STATIC,349,30,13,8
+    CTEXT           "BAVG",IDC_STATIC,370,30,20,8
+    GROUPBOX        "Pitching",IDC_STATIC,12,12,410,262
+    CTEXT           "Static",IDC_TEAMNAME,124,3,183,9
+    PUSHBUTTON      "Next",IDC_NEXT,168,282,50,14,NOT WS_VISIBLE | WS_DISABLED
+    LTEXT           "",IDC_STAT1,108,46,308,8
+    LTEXT           "",IDC_STAT_NAME1,24,46,80,8
+    LTEXT           "",IDC_STAT_NAME2,24,55,80,8
+    LTEXT           "",IDC_STAT_NAME3,24,64,80,8
+    LTEXT           "",IDC_STAT_NAME4,24,73,80,8
+    LTEXT           "",IDC_STAT_NAME5,24,82,80,8
+    LTEXT           "",IDC_STAT_NAME6,24,91,80,8
+    LTEXT           "",IDC_STAT_NAME7,24,100,80,8
+    LTEXT           "",IDC_STAT_NAME8,24,109,80,8
+    LTEXT           "",IDC_STAT_NAME9,24,118,80,8
+    LTEXT           "",IDC_STAT_NAME10,24,127,80,8
+    LTEXT           "",IDC_STAT_NAME11,24,136,80,8
+    LTEXT           "",IDC_STAT_NAME12,24,145,80,8
+    LTEXT           "",IDC_STAT_NAME13,24,154,80,8
+    LTEXT           "",IDC_STAT_NAME14,24,163,80,8
+    LTEXT           "",IDC_STAT_NAME15,24,172,80,8
+    LTEXT           "",IDC_STAT_NAME16,24,181,80,8
+    LTEXT           "",IDC_STAT_NAME17,24,190,80,8
+    LTEXT           "",IDC_STAT_NAME18,24,199,80,8
+    LTEXT           "",IDC_STAT_NAME19,24,208,80,8
+    LTEXT           "",IDC_STAT_NAME20,24,217,80,8
+    LTEXT           "",IDC_STAT2,108,55,308,8
+    LTEXT           "",IDC_STAT3,108,64,308,8
+    LTEXT           "",IDC_STAT4,108,73,308,8
+    LTEXT           "",IDC_STAT5,108,82,308,8
+    LTEXT           "",IDC_STAT6,108,91,308,8
+    LTEXT           "",IDC_STAT7,108,100,308,8
+    LTEXT           "",IDC_STAT8,108,109,308,8
+    LTEXT           "",IDC_STAT9,108,118,308,8
+    LTEXT           "",IDC_STAT10,108,127,308,8
+    LTEXT           "",IDC_STAT11,108,136,308,8
+    LTEXT           "",IDC_STAT12,108,145,308,8
+    LTEXT           "",IDC_STAT13,108,154,308,8
+    LTEXT           "",IDC_STAT14,108,163,308,8
+    LTEXT           "",IDC_STAT15,108,172,308,8
+    LTEXT           "",IDC_STAT16,108,181,308,8
+    LTEXT           "",IDC_STAT17,108,190,308,8
+    LTEXT           "",IDC_STAT18,108,199,308,8
+    LTEXT           "",IDC_STAT19,108,208,308,8
+    LTEXT           "",IDC_STAT20,108,217,308,8
+    LTEXT           "",IDC_STAT21,108,226,308,8
+    LTEXT           "",IDC_STAT22,108,235,308,8
+    LTEXT           "",IDC_STAT23,108,244,308,8
+    LTEXT           "",IDC_STAT24,108,253,308,8
+    LTEXT           "",IDC_STAT25,108,262,308,8
+    LTEXT           "",IDC_STAT_NAME21,24,226,80,8
+    LTEXT           "",IDC_STAT_NAME22,24,235,80,8
+    LTEXT           "",IDC_STAT_NAME23,24,244,80,8
+    LTEXT           "",IDC_STAT_NAME24,24,253,80,8
+    LTEXT           "",IDC_STAT_NAME25,24,262,80,8
+    PUSHBUTTON      "Hitting",IDC_HITTING,220,282,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,272,282,50,14
+    PUSHBUTTON      "Previous",IDC_PREV,116,282,50,14,NOT WS_VISIBLE | WS_DISABLED
+END
+
+IDD_SEASON_TEAM_STATS DIALOG 0, 0, 441, 303
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "All-Time Baseball Lineup"
+FONT 8, "MS Sans Serif"
+BEGIN
+    LTEXT           "Name",IDC_STATIC,24,30,80,8
+    LTEXT           "AVG",IDC_STATIC,108,30,16,8
+    LTEXT           "AB",IDC_STATIC,137,30,13,8
+    LTEXT           "R",IDC_STATIC,165,30,13,8
+    LTEXT           "H",IDC_STATIC,191,30,13,8
+    LTEXT           "2B",IDC_STATIC,215,30,10,8
+    LTEXT           "3B",IDC_STATIC,241,30,10,8
+    LTEXT           "HR",IDC_STATIC,267,30,12,8
+    LTEXT           "RBI",IDC_STATIC,294,30,13,8
+    LTEXT           "BB",IDC_STATIC,322,30,13,8
+    LTEXT           "K",IDC_STATIC,350,30,13,8
+    LTEXT           "SB",IDC_STATIC,372,30,13,8
+    LTEXT           "CS",IDC_STATIC,399,30,13,8
+    GROUPBOX        "Hitting",IDC_STATIC,16,12,410,262
+    CTEXT           "Static",IDC_TEAMNAME,124,3,183,9
+    PUSHBUTTON      "Next",IDC_NEXT,169,282,50,14,NOT WS_VISIBLE | WS_DISABLED
+    LTEXT           "",IDC_STAT1,108,46,308,8
+    LTEXT           "",IDC_STAT_NAME1,24,46,80,8
+    LTEXT           "",IDC_STAT_NAME2,24,55,80,8
+    LTEXT           "",IDC_STAT_NAME3,24,64,80,8
+    LTEXT           "",IDC_STAT_NAME4,24,73,80,8
+    LTEXT           "",IDC_STAT_NAME5,24,82,80,8
+    LTEXT           "",IDC_STAT_NAME6,24,91,80,8
+    LTEXT           "",IDC_STAT_NAME7,24,100,80,8
+    LTEXT           "",IDC_STAT_NAME8,24,109,80,8
+    LTEXT           "",IDC_STAT_NAME9,24,118,80,8
+    LTEXT           "",IDC_STAT_NAME10,24,127,80,8
+    LTEXT           "",IDC_STAT_NAME11,24,136,80,8
+    LTEXT           "",IDC_STAT_NAME12,24,145,80,8
+    LTEXT           "",IDC_STAT_NAME13,24,154,80,8
+    LTEXT           "",IDC_STAT_NAME14,24,163,80,8
+    LTEXT           "",IDC_STAT_NAME15,24,172,80,8
+    LTEXT           "",IDC_STAT_NAME16,24,181,80,8
+    LTEXT           "",IDC_STAT_NAME17,24,190,80,8
+    LTEXT           "",IDC_STAT_NAME18,24,199,80,8
+    LTEXT           "",IDC_STAT_NAME19,24,208,80,8
+    LTEXT           "",IDC_STAT_NAME20,24,217,80,8
+    LTEXT           "",IDC_STAT2,108,55,308,8
+    LTEXT           "",IDC_STAT3,108,64,308,8
+    LTEXT           "",IDC_STAT4,108,73,308,8
+    LTEXT           "",IDC_STAT5,108,82,308,8
+    LTEXT           "",IDC_STAT6,108,91,308,8
+    LTEXT           "",IDC_STAT7,108,100,308,8
+    LTEXT           "",IDC_STAT8,108,109,308,8
+    LTEXT           "",IDC_STAT9,108,118,308,8
+    LTEXT           "",IDC_STAT10,108,127,308,8
+    LTEXT           "",IDC_STAT11,108,136,308,8
+    LTEXT           "",IDC_STAT12,108,145,308,8
+    LTEXT           "",IDC_STAT13,108,154,308,8
+    LTEXT           "",IDC_STAT14,108,163,308,8
+    LTEXT           "",IDC_STAT15,108,172,308,8
+    LTEXT           "",IDC_STAT16,108,181,308,8
+    LTEXT           "",IDC_STAT17,108,190,308,8
+    LTEXT           "",IDC_STAT18,108,199,308,8
+    LTEXT           "",IDC_STAT19,108,208,308,8
+    LTEXT           "",IDC_STAT20,108,217,308,8
+    LTEXT           "",IDC_STAT21,108,226,308,8
+    LTEXT           "",IDC_STAT22,108,235,308,8
+    LTEXT           "",IDC_STAT23,108,244,308,8
+    LTEXT           "",IDC_STAT24,108,253,308,8
+    LTEXT           "",IDC_STAT25,108,262,308,8
+    LTEXT           "",IDC_STAT_NAME21,24,226,80,8
+    LTEXT           "",IDC_STAT_NAME22,24,235,80,8
+    LTEXT           "",IDC_STAT_NAME23,24,244,80,8
+    LTEXT           "",IDC_STAT_NAME24,24,253,80,8
+    LTEXT           "",IDC_STAT_NAME25,24,262,80,8
+    PUSHBUTTON      "Pitching",IDC_PITCHING,222,282,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,274,282,50,14
+    PUSHBUTTON      "Previous",IDC_PREV,117,282,50,14,NOT WS_VISIBLE | WS_DISABLED
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_ALLTIME, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 410
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 189
+    END
+
+    IDD_NEWGAME, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 405
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 186
+    END
+
+    IDD_MANAGE, DIALOG
+    BEGIN
+        BOTTOMMARGIN, 196
+    END
+
+    IDD_TEAM_STATS, DIALOG
+    BEGIN
+        RIGHTMARGIN, 426
+        BOTTOMMARGIN, 296
+    END
+
+    IDD_DB_FIX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 538
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 316
+    END
+
+    IDD_ABOUT, DIALOG
+    BEGIN
+    END
+
+    IDD_LICENSE, DIALOG
+    BEGIN
+    END
+
+    IDD_README, DIALOG
+    BEGIN
+        BOTTOMMARGIN, 177
+    END
+
+    IDD_GAMELOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 14
+        RIGHTMARGIN, 466
+        BOTTOMMARGIN, 295
+    END
+
+    IDD_CONFIG, DIALOG
+    BEGIN
+        BOTTOMMARGIN, 177
+    END
+
+    IDD_CUSTOMTEAM, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 538
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 316
+    END
+
+    IDD_SEASON, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 405
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 186
+    END
+
+    IDD_SEASON_TEAM_STATS, DIALOG
+    BEGIN
+        RIGHTMARGIN, 426
+        BOTTOMMARGIN, 296
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_PLAYBALL DLGINIT
+BEGIN
+    IDC_PITCH_CHOICES, 0x403, 1, 0
+"\000" 
+    IDC_HIT_CHOICES, 0x403, 1, 0
+"\000" 
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_BASES3              BITMAP                  "Bases3.bmp"
+IDB_BASES1              BITMAP                  "Bases1.bmp"
+IDB_BASES12             BITMAP                  "Bases12.bmp"
+IDB_BASES123            BITMAP                  "Bases123.bmp"
+IDB_BASES13             BITMAP                  "Bases13.bmp"
+IDB_BASES2              BITMAP                  "Bases2.bmp"
+IDB_BASES23             BITMAP                  "Bases23.bmp"
+IDB_BASES0              BITMAP                  "Bases0.bmp"
+IDB_ALLTIME             BITMAP                  "all-time.bmp"
+IDB_THIRD2              BITMAP                  "third_small.bmp"
+IDB_THIRD               BITMAP                  "third_slide.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDI_ICON1               ICON                    "icon1.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DLL
+//
+
+IDR_DLL2                DLL                     "C:\\Program Files (x86)\\eSellerate SDK\\eSellerateEngine.dll"
+#endif    // English (United States) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
